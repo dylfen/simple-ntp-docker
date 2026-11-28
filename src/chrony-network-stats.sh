@@ -725,7 +725,7 @@ $CSS_CUSTOM_ROOT
     <div class="container">
         <main>
             <section id="chrony-graphs">
-                <h2>Chrony Graphs <a target="_blank" href="https://chrony-project.org/doc/latest/chronyc.html#:~:text=System%20clock-,tracking,-The%20tracking%20command">[Data Legend]</a></h2>
+                <h2>Chrony Graphs <a target="_blank" href="https://chrony-project.org/doc/latest/chronyc.html">[Data Legend]</a></h2>
 
 EOF
 
@@ -787,18 +787,18 @@ EOF
     cat >>"$OUTPUT_DIR/$HTML_FILENAME" <<EOF
 
             <section id="chrony-stats">
-                <h2>Chrony - NTP Statistics <a target="_blank" href="https://chrony-project.org/doc/latest/chronyc.html#:~:text=System%20clock-,tracking,-The%20tracking%20command">[Data Legend]</a></h2>
+                <h2>Chrony - NTP Statistics</h2>
 
-                <h3>Command: <code>chronyc${CHRONYC_DISPLAY_OPTS} tracking</code></h3>
+                <h3>Command: <code>chronyc${CHRONYC_DISPLAY_OPTS} tracking</code> <a target="_blank" href="https://chrony-project.org/doc/latest/chronyc.html#:~:text=System%20clock-,tracking,-The%20tracking%20command">[Data Legend]</a></h3>
                 <pre><code>${CHRONYC_TRACKING_HTML}</code></pre>
 
-                <h3>Command: <code>chronyc${CHRONYC_DISPLAY_OPTS} sources -v</code></h3>
+                <h3>Command: <code>chronyc${CHRONYC_DISPLAY_OPTS} sources -v</code> <a target="_blank" href="https://chrony-project.org/doc/latest/chronyc.html#:~:text=,sources,-[-a]%20[-v]">[Data Legend]</a></h3>
                 <pre><code>${CHRONYC_SOURCES}</code></pre>
 
-                <h3>Command: <code>chronyc${CHRONYC_DISPLAY_OPTS} selectdata -v</code></h3>
+                <h3>Command: <code>chronyc${CHRONYC_DISPLAY_OPTS} selectdata -v</code> <a target="_blank" href="https://chrony-project.org/doc/latest/chronyc.html#:~:text=selectdata,-[-a]%20[-v]">[Data Legend]</a></h3>
                 <pre><code>${CHRONYC_SELECTDATA}</code></pre>
 
-                <h3>Command: <code>chronyc${CHRONYC_DISPLAY_OPTS} sourcestats -v</code></h3>
+                <h3>Command: <code>chronyc${CHRONYC_DISPLAY_OPTS} sourcestats -v</code> <a target="_blank" href="https://chrony-project.org/doc/latest/chronyc.html#:~:text=sourcestats,-[-a]%20[-v]">[Data Legend]</a></h3>
                 <pre><code>${CHRONYC_SOURCESTATS}</code></pre>
             </section>
         </main>
@@ -900,3 +900,4 @@ main() {
 }
 
 main
+
