@@ -5,7 +5,7 @@ RUN apk upgrade  && \
     apk add bash curl nginx tzdata chrony-nts vnstat rrdtool && \
     apk cache clean 
 RUN mkdir /www && \
-    echo '*/10 * * * * bash /opt/chrony-network-stats.sh' >> /var/spool/cron/crontabs/root 
+    echo '*/5 * * * * bash /opt/chrony-network-stats.sh' >> /var/spool/cron/crontabs/root 
 
 # copy entrypoint script
 COPY ./src/startup.sh /opt/startup.sh
